@@ -1,7 +1,3 @@
-<<<<<<< HEAD
-# Emotion-Classification-A-Comparative-Study-of-Deep-Learning-Architectures
-Comparative benchmark of RNN, LSTM, GRU, and Bidirectional architectures for text emotion classification on the DAIR-AI Emotion dataset
-=======
 # Emotion Classification: A Comparative Study of Deep Learning Architectures
 
 A systematic empirical comparison of five recurrent deep learning architectures — **RNN, LSTM, BiLSTM, GRU, and BiGRU** — for multi-class text-based emotion classification on the [`dair-ai/emotion`](https://huggingface.co/datasets/dair-ai/emotion) dataset.
@@ -237,4 +233,3 @@ Emotion-Classification-A-Comparative-Study-of-Deep-Learning-Architectures/
 
 This project is licensed under the [MIT License](LICENSE).
 
->>>>>>> master
